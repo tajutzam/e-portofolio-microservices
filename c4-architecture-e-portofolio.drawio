@@ -1,0 +1,782 @@
+<mxfile host="app.diagrams.net" agent="Antigravity" pages="5">
+  <diagram id="c4-overview" name="00 - C4 Overview (Zoom In)">
+    <mxGraphModel dx="1800" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1800" pageHeight="1120" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diag_title" value="&lt;b style=&quot;font-size:20px;&quot;&gt;TaskFlow E-Portofolio — C4 Model Overview (Level 1 → Level 4)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="40" y="18" width="960" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="diag_sub" value="Gambaran hierarki arsitektur 4 level (Context, Containers, Components, Code) sesuai implementasi aktif tanpa Article &amp;amp; Album" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="40" y="50" width="1060" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_user" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Kreator &amp;amp; Pengunjung&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Person]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Mengelola proyek &amp;amp; melihat portofolio&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;verticalAlign=top;spacingTop=10;spacingLeft=8;spacingRight=8;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="95" y="119" width="130" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_user_head" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="144.0" y="95" width="32" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_sys" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;TaskFlow E-Portofolio&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Software System]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Workspace proyek, discovery &amp;amp; portofolio&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#6DBE45;strokeWidth=4;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="95" y="225" width="130" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_ext1" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;External Demo &amp;amp; Git Repo&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[External System]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Tautan demo &amp;amp; kode sumber&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#8A8A8A;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="275" y="225" width="120" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_ext2" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Browser localStorage&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[External Storage]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;JWT &amp;amp; sync avatar antar-tab&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#8A8A8A;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="95" y="330" width="130" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_e1" value="&lt;b&gt;Uses&lt;/b&gt;&lt;br/&gt;[HTTPS]" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov1_user" target="ov1_sys">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_e2" value="&lt;b&gt;Links to&lt;/b&gt;&lt;br/&gt;[HTTP(S)]" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov1_sys" target="ov1_ext1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_e3" value="&lt;b&gt;Stores session&lt;/b&gt;&lt;br/&gt;[Web API]" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov1_sys" target="ov1_ext2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov1_cap" value="&lt;b&gt;System Context — TaskFlow E-Portofolio&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#666666;'&gt;Interaksi pengguna dengan sistem &amp;amp; layanan eksternal&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=8;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="45" y="405" width="360" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_user" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Kreator / Pengunjung&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Person]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Mengakses Web SPA&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;verticalAlign=top;spacingTop=10;spacingLeft=8;spacingRight=8;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="585" y="219" width="125" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_user_head" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="631.5" y="195" width="32" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_bnd" value="&lt;div style=&quot;text-align:left;line-height:1.2;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;TaskFlow E-Portofolio&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Software System]&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#6DBE45;strokeWidth=4;dashed=0;fontColor=#333333;align=left;verticalAlign=bottom;spacingLeft=10;spacingBottom=8;" vertex="1" parent="1">
+          <mxGeometry x="460" y="310" width="420" height="265" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_web" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Web Interface&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Svelte 5 SPA :5173]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Dashboard, Project, Discovery, Profile&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="475" y="325" width="118" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_gw" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;API Gateway&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Express :3000]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Reverse proxy /api/v1/*&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="612" y="325" width="118" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_auth" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Auth Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Express :3001]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;JWT RS256 &amp;amp; Dashboard&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="748" y="325" width="118" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_proj" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Project Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Express :3003]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Project, Roadmap, Task&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="475" y="412" width="118" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_prof" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Profile Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Express :3002]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Profil, Sertifikasi, Publik&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#F5B800;strokeWidth=4;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="612" y="412" width="118" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_disc" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Discovery Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Express :3006]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Pencarian Publik&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="748" y="412" width="118" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_db" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;PostgreSQL 17&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Database]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;users, profiles, projects...&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="535" y="495" width="118" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_vol" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;profile_uploads&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Docker Volume]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Avatar &amp;amp; sertifikat&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="700" y="495" width="118" height="62" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e1" value="&lt;b&gt;Visits&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_user" target="ov2_web">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e2" value="&lt;b&gt;JSON&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_web" target="ov2_gw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e3" value="&lt;b&gt;Proxy&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_gw" target="ov2_auth">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e4" value="&lt;b&gt;Proxy&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_gw" target="ov2_proj">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e5" value="&lt;b&gt;Proxy&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_gw" target="ov2_prof">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e6" value="&lt;b&gt;Proxy&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_gw" target="ov2_disc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e7" value="&lt;b&gt;SQL&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_prof" target="ov2_db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_e8" value="&lt;b&gt;Files&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov2_prof" target="ov2_vol">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov2_cap" value="&lt;b&gt;Container Diagram — TaskFlow E-Portofolio&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#666666;'&gt;SPA, API Gateway, 4 Microservice aktif, PostgreSQL &amp;amp; Volume&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=8;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="460" y="582" width="420" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_gw" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;API Gateway&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Container :3000]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Proxy /profile &amp;amp; /:username&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1040" y="450" width="128" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_bnd" value="&lt;div style=&quot;text-align:left;line-height:1.2;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Profile Service :3002&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Container: Express + Prisma]&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#F5B800;strokeWidth=4;dashed=0;fontColor=#333333;align=left;verticalAlign=bottom;spacingLeft=10;spacingBottom=8;" vertex="1" parent="1">
+          <mxGeometry x="930" y="535" width="385" height="225" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_pub" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Public Controller&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Component]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;GET /:username &amp;amp; cert media&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#C82300;strokeWidth=3;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="945" y="550" width="112" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_prof" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Profile Controller&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Component]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;GET/PUT/DELETE /profile&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1068" y="550" width="112" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_cert" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Cert Controller&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Component]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;CRUD /certifications&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1190" y="550" width="112" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_mw" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Auth &amp;amp; Upload MW&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Component]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;JWT RS256 + Multer&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="945" y="648" width="168" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_svc" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Profile Service &amp;amp; DB&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Component]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Prisma Client ORM&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1134" y="648" width="168" height="56" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_db" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;PostgreSQL&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Database]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;users, profiles, projects&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="970" y="795" width="120" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_vol" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;profile_uploads&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Volume]&lt;/span&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;Avatar &amp;amp; sertifikat&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=10;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1155" y="795" width="120" height="58" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_e1" value="&lt;b&gt;Calls&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov3_gw" target="ov3_pub">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_e2" value="&lt;b&gt;Calls&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov3_gw" target="ov3_prof">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_e3" value="&lt;b&gt;Calls&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov3_gw" target="ov3_cert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_e4" value="&lt;b&gt;Uses&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov3_prof" target="ov3_svc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_e5" value="&lt;b&gt;Verifies&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov3_cert" target="ov3_mw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_e6" value="&lt;b&gt;Queries&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov3_svc" target="ov3_db">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_e7" value="&lt;b&gt;Reads/Writes&lt;/b&gt;" style="edgeStyle=none;rounded=0;html=1;dashed=1;dashPattern=3 3;strokeColor=#707070;strokeWidth=1;endArrow=block;endFill=1;fontColor=#444444;fontSize=6;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ov3_mw" target="ov3_vol">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov3_cap" value="&lt;b&gt;Component Diagram — Profile Service (:3002)&lt;/b&gt;&lt;br/&gt;&lt;span style='color:#666666;'&gt;Controller, Middleware JWT/Upload, Service &amp;amp; Prisma Client&lt;/span&gt;" style="text;html=1;align=left;verticalAlign=top;fontSize=8;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="930" y="860" width="385" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_bnd" value="&lt;div style=&quot;text-align:left;line-height:1.2;&quot;&gt;&lt;b style=&quot;font-size:8px;&quot;&gt;Profile &amp;amp; Domain Code&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:6.5px;&quot;&gt;[Level 4: UML Classes]&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#C82300;strokeWidth=4;dashed=0;fontColor=#333333;align=left;verticalAlign=bottom;spacingLeft=10;spacingBottom=8;" vertex="1" parent="1">
+          <mxGeometry x="1375" y="675" width="390" height="275" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_c1" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:3px 5px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:6px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:7px;&quot;&gt;PublicController&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:3px 5px;font-size:6px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;- prisma: PrismaClient&lt;/div&gt;&lt;div style=&quot;padding:3px 5px;font-size:6px;line-height:1.35;&quot;&gt;+ getPortfolio(req, res)&lt;br/&gt;+ getCertificationImage(req, res)&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1495" y="690" width="155" height="74" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_c2" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:3px 5px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:6px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:7px;&quot;&gt;User&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:3px 5px;font-size:6px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID&lt;br/&gt;+ username: String&lt;br/&gt;+ email: String&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1390" y="800" width="108" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_c3" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:3px 5px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:6px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:7px;&quot;&gt;Profile&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:3px 5px;font-size:6px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ displayName: String&lt;br/&gt;+ education: String?&lt;br/&gt;+ occupation: String?&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1515" y="800" width="112" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_c4" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:3px 5px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:6px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Model&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:7px;&quot;&gt;Project &amp;amp; Cert&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:3px 5px;font-size:6px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ visibility: Enum&lt;br/&gt;+ techStack: String[]&lt;br/&gt;+ imageUrl: String&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1642" y="800" width="110" height="72" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_e1" value="" style="endArrow=open;dashed=1;strokeColor=#333333;" edge="1" parent="1" source="ov4_c1" target="ov4_c2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_e2" value="" style="endArrow=open;dashed=1;strokeColor=#333333;" edge="1" parent="1" source="ov4_c1" target="ov4_c3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ov4_e3" value="" style="endArrow=open;dashed=1;strokeColor=#333333;" edge="1" parent="1" source="ov4_c1" target="ov4_c4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="zoom_1_2" value="" style="edgeStyle=none;html=1;strokeColor=#6DBE45;strokeWidth=5;startArrow=oval;startFill=1;startSize=8;endArrow=open;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="225" y="285" as="sourcePoint" />
+            <mxPoint x="455" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zoom_lbl_1" value="&lt;b&gt;Zoom in&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontColor=#6DBE45;" vertex="1" parent="1">
+          <mxGeometry x="310" y="295" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="zoom_2_3" value="" style="edgeStyle=none;html=1;strokeColor=#F5B800;strokeWidth=5;startArrow=oval;startFill=1;startSize=8;endArrow=open;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="725" y="468" as="sourcePoint" />
+            <mxPoint x="925" y="585" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zoom_lbl_2" value="&lt;b&gt;Zoom in&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontColor=#E0A800;" vertex="1" parent="1">
+          <mxGeometry x="760" y="545" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="zoom_3_4" value="" style="edgeStyle=none;html=1;strokeColor=#C82300;strokeWidth=5;startArrow=oval;startFill=1;startSize=8;endArrow=open;endSize=12;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1055" y="600" as="sourcePoint" />
+            <mxPoint x="1370" y="720" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zoom_lbl_3" value="&lt;b&gt;Zoom in&lt;/b&gt;" style="text;html=1;align=center;verticalAlign=middle;fontSize=16;fontColor=#C82300;" vertex="1" parent="1">
+          <mxGeometry x="1335" y="625" width="100" height="28" as="geometry" />
+        </mxCell>
+        <mxCell id="lvl_lbl_0" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;span style=&quot;font-size:20px;color:#222222;&quot;&gt;Level 1&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:32px;color:#000000;&quot;&gt;Context&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="75" y="995" width="280" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="lvl_lbl_1" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;span style=&quot;font-size:20px;color:#222222;&quot;&gt;Level 2&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:32px;color:#000000;&quot;&gt;Containers&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="530" y="995" width="280" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="lvl_lbl_2" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;span style=&quot;font-size:20px;color:#222222;&quot;&gt;Level 3&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:32px;color:#000000;&quot;&gt;Components&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="982" y="995" width="280" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="lvl_lbl_3" value="&lt;div style=&quot;text-align:center;&quot;&gt;&lt;span style=&quot;font-size:20px;color:#222222;&quot;&gt;Level 4&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:32px;color:#000000;&quot;&gt;Code&lt;/b&gt;&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;" vertex="1" parent="1">
+          <mxGeometry x="1430" y="995" width="280" height="85" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="c4-l1-context" name="01 - Level 1 Context">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="900" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diag_title" value="&lt;b style=&quot;font-size:20px;&quot;&gt;C4 Level 1 — System Context Diagram: TaskFlow E-Portofolio&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="960" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="diag_sub" value="Menunjukkan pengguna utama, sistem TaskFlow E-Portofolio, dan ketergantungan eksternal" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="30" y="52" width="1060" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p_creator" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Kreator / Pemilik Akun&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Person]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Pengguna terdaftar yang mengelola proyek, roadmap, task, profil, dan sertifikasi di Workspace.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;verticalAlign=top;spacingTop=18;spacingLeft=8;spacingRight=8;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="330" y="162" width="230" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="p_creator_head" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="420.0" y="120" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p_visitor" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Pengunjung Publik / Recruiter&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Person]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Pengguna anonim yang mencari kreator via Discovery dan meninjau halaman portofolio publik.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;verticalAlign=top;spacingTop=18;spacingLeft=8;spacingRight=8;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="820" y="162" width="230" height="123" as="geometry" />
+        </mxCell>
+        <mxCell id="p_visitor_head" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="910.0" y="120" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="sys_taskflow" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;TaskFlow E-Portofolio&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Software System]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Platform manajemen proyek (Dashboard, Project, Discovery, Profile) dan publikasi halaman portofolio digital per username.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="535" y="400" width="310" height="145" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_repo" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;External Demo, Git Repo &amp;amp; Docs&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[External System]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Tautan demo live, repository source code, dan dokumen proyek eksternal berbasis HTTP(S).&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#8A8A8A;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="412" width="250" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_browser" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Browser Storage (localStorage)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[External Runtime]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Menyimpan token JWT (folio_token), sesi user, serta event sinkronisasi avatar antar-tab (folio_profile_updated).&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#8A8A8A;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="565" y="665" width="250" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="&lt;b&gt;Login, kelola Dashboard, Project, Roadmap, Task, Profile &amp;amp; Sertifikasi&lt;/b&gt;&lt;br/&gt;[HTTPS / Web Browser]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="p_creator" target="sys_taskflow">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="445" y="345" />
+              <mxPoint x="630" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r2" value="&lt;b&gt;Cari kreator di Discovery &amp;amp; buka halaman /{username}&lt;/b&gt;&lt;br/&gt;[HTTPS / Web Browser]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="p_visitor" target="sys_taskflow">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="935" y="345" />
+              <mxPoint x="750" y="345" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r3" value="&lt;b&gt;Menautkan demo proyek, kode sumber, dan dokumen&lt;/b&gt;&lt;br/&gt;[HTTP(S) Links]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="sys_taskflow" target="ext_repo">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r4" value="&lt;b&gt;Menyimpan token sesi &amp;amp; broadcast update avatar antar-tab&lt;/b&gt;&lt;br/&gt;[Web Storage API]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="sys_taskflow" target="ext_browser">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_box" value="&lt;b&gt;Legend&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;fontColor=#222222;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="40" y="650" width="220" height="128" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="52" y="685" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_0" value="Person" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="82" y="682" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1168BD;strokeColor=#0B4884;" vertex="1" parent="1">
+          <mxGeometry x="52" y="713" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_1" value="Software System (Internal)" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="82" y="710" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#999999;strokeColor=#8A8A8A;" vertex="1" parent="1">
+          <mxGeometry x="52" y="741" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_2" value="External System / Runtime" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="82" y="738" width="168" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="c4-l2-containers" name="02 - Level 2 Containers">
+    <mxGraphModel dx="1760" dy="1140" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1140" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diag_title" value="&lt;b style=&quot;font-size:20px;&quot;&gt;C4 Level 2 — Container Diagram: TaskFlow E-Portofolio&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="960" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="diag_sub" value="Arsitektur container aktif (Docker Compose + Vite SPA): SPA, API Gateway, 4 Microservice (Auth, Profile, Project, Discovery), PostgreSQL, dan Docker Volume" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="30" y="52" width="1060" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="p_creator" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Kreator / Pemilik Akun&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Person]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Mengelola workspace (Dashboard, Project, Discovery, Profile).&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;verticalAlign=top;spacingTop=18;spacingLeft=8;spacingRight=8;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="430" y="137" width="220" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="p_creator_head" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="515.0" y="95" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="p_visitor" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Pengunjung Publik&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Person]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Mencari portofolio &amp;amp; membuka /{username}.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=18;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;fontColor=#FFFFFF;verticalAlign=top;spacingTop=18;spacingLeft=8;spacingRight=8;spacingBottom=6;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="137" width="220" height="103" as="geometry" />
+        </mxCell>
+        <mxCell id="p_visitor_head" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="1145.0" y="95" width="50" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="bnd_sys" value="&lt;div style=&quot;text-align:left;line-height:1.2;&quot;&gt;&lt;b style=&quot;font-size:12px;&quot;&gt;TaskFlow E-Portofolio&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Software System — Docker Compose Network: eportofolio]&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontColor=#333333;align=left;verticalAlign=bottom;spacingLeft=10;spacingBottom=8;" vertex="1" parent="1">
+          <mxGeometry x="60" y="295" width="1640" height="790" as="geometry" />
+        </mxCell>
+        <mxCell id="c_web" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Web Interface (SPA)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Svelte 5, Vite :5173]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Landing Page (/), Workspace privat (Dashboard, Project, Discovery, Profile), dan halaman Portofolio Publik (/{username}).&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="240" y="335" width="340" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="c_gw" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;API Gateway&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Node.js, Express :3000]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Reverse proxy tunggal /api/v1/* (CORS, Helmet, http-proxy-middleware) ke Auth, Profile, Project, dan Discovery Service.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="940" y="335" width="340" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="c_auth" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Auth Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Express, Prisma :3001]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Registrasi, login, penerbitan JWT RS256, /auth/me, ubah/pulihkan password, dan agregasi statistik /dashboard.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="110" y="565" width="330" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_profile" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Profile Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Express, Multer, Prisma :3002]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Profil privat (education, occupation, avatar), CRUD sertifikasi, media publik, dan endpoint portofolio publik /:username.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="500" y="565" width="350" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_project" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Project Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Express, Prisma :3003]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;CRUD Project (visibility public/private, techStack), Roadmap, Task (project &amp;amp; roadmap), dan ProjectDocument.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="910" y="565" width="340" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_discovery" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Discovery Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Express, Prisma :3006]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Endpoint publik GET /discovery/portfolios?q=... tanpa JWT; mencari profil, proyek publik, dan sertifikasi.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1310" y="565" width="340" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="c_jwt" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;JWT Keypair (RS256)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Secrets: PEM Files]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Private key (hanya di Auth Service) &amp;amp; Public key (shared read-only untuk verifikasi token di semua service privat).&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2E6CA4;strokeColor=#22527D;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="110" y="850" width="300" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="c_db" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;PostgreSQL Database&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: PostgreSQL 17]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Tabel: users, profiles, certifications, projects, roadmaps, tasks, project_documents (migrasi via one-shot Prisma migrator).&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="610" y="835" width="420" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="c_vol" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;Profile Uploads Volume&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Docker Volume]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Menyimpan file gambar avatar &amp;amp; sertifikasi UUID.ext (profile_uploads:/app/uploads).&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1220" y="840" width="330" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="e_u1" value="&lt;b&gt;Mengelola workspace&lt;/b&gt;&lt;br/&gt;[HTTPS]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="p_creator" target="c_web">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="270" />
+              <mxPoint x="380" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_u2" value="&lt;b&gt;Membuka Landing &amp;amp; /{username}&lt;/b&gt;&lt;br/&gt;[HTTPS]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="p_visitor" target="c_web">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1170" y="270" />
+              <mxPoint x="470" y="270" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_wg" value="&lt;b&gt;API calls (/api/v1/*)&lt;/b&gt;&lt;br/&gt;[JSON / Multipart + Bearer JWT]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_web" target="c_gw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ga" value="&lt;b&gt;/auth, /dashboard&lt;/b&gt;&lt;br/&gt;[HTTP Proxy]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_gw" target="c_auth">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1020" y="505" />
+              <mxPoint x="275" y="505" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gp" value="&lt;b&gt;/profile, /portfolio, /:username&lt;/b&gt;&lt;br/&gt;[HTTP Proxy]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_gw" target="c_profile">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="520" />
+              <mxPoint x="675" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gj" value="&lt;b&gt;/projects, /tasks, /documents&lt;/b&gt;&lt;br/&gt;[HTTP Proxy]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_gw" target="c_project">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="520" />
+              <mxPoint x="1080" y="520" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_gd" value="&lt;b&gt;/discovery (publik)&lt;/b&gt;&lt;br/&gt;[HTTP Proxy]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_gw" target="c_discovery">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="505" />
+              <mxPoint x="1480" y="505" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_aj" value="&lt;b&gt;Sign &amp;amp; Verify&lt;/b&gt;&lt;br/&gt;[RS256 PEM]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_auth" target="c_jwt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="775" />
+              <mxPoint x="220" y="850" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pj" value="&lt;b&gt;Verify JWT&lt;/b&gt;&lt;br/&gt;[Public PEM]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_profile" target="c_jwt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="560" y="755" />
+              <mxPoint x="330" y="755" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_rj" value="&lt;b&gt;Verify JWT&lt;/b&gt;&lt;br/&gt;[Public PEM]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_project" target="c_jwt">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="735" />
+              <mxPoint x="370" y="735" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_adb" value="&lt;b&gt;Read/Write&lt;/b&gt;&lt;br/&gt;[Prisma / SQL]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_auth" target="c_db">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="330" y="790" />
+              <mxPoint x="680" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pdb" value="&lt;b&gt;Read/Write&lt;/b&gt;&lt;br/&gt;[Prisma / SQL]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_profile" target="c_db">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="710" y="790" />
+              <mxPoint x="770" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_jdb" value="&lt;b&gt;Read/Write&lt;/b&gt;&lt;br/&gt;[Prisma / SQL]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_project" target="c_db">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1080" y="790" />
+              <mxPoint x="880" y="790" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ddb" value="&lt;b&gt;Read-only public&lt;/b&gt;&lt;br/&gt;[Prisma / SQL]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_discovery" target="c_db">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1480" y="805" />
+              <mxPoint x="960" y="805" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_pvol" value="&lt;b&gt;Simpan &amp;amp; sajikan gambar&lt;/b&gt;&lt;br/&gt;[FS / Multipart]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="c_profile" target="c_vol">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="790" y="765" />
+              <mxPoint x="1385" y="765" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="legend_box" value="&lt;b&gt;Legend&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;fontColor=#222222;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1490" y="40" width="220" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#08427B;strokeColor=#073B6F;" vertex="1" parent="1">
+          <mxGeometry x="1502" y="75" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_0" value="Person" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1532" y="72" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;" vertex="1" parent="1">
+          <mxGeometry x="1502" y="103" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_1" value="Container (App/Service)" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1532" y="100" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;" vertex="1" parent="1">
+          <mxGeometry x="1502" y="131" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_2" value="Database / Storage" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1532" y="128" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E6CA4;strokeColor=#22527D;" vertex="1" parent="1">
+          <mxGeometry x="1502" y="159" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_3" value="Secrets / Keypair" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1532" y="156" width="168" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="c4-l3-components" name="03 - Level 3 Components">
+    <mxGraphModel dx="1720" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1720" pageHeight="1120" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diag_title" value="&lt;b style=&quot;font-size:20px;&quot;&gt;C4 Level 3 — Component Diagram: Profile Service (:3002)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="960" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="diag_sub" value="Zoom ke dalam container Profile Service: routing publik &amp;amp; privat, middleware JWT &amp;amp; upload, controller, service, dan akses DB/storage" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="30" y="52" width="1060" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_gw" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;API Gateway&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Express :3000]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Meneruskan request /profile/*, /portfolio/:username, /:username, dan /profile/media/*.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="680" y="95" width="360" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="bnd_prof" value="&lt;div style=&quot;text-align:left;line-height:1.2;&quot;&gt;&lt;b style=&quot;font-size:12px;&quot;&gt;Profile Service (:3002)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Node.js, Express, Multer, Prisma]&lt;/span&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=#444444;strokeWidth=1.5;dashed=1;dashPattern=6 4;fontColor=#333333;align=left;verticalAlign=bottom;spacingLeft=10;spacingBottom=8;" vertex="1" parent="1">
+          <mxGeometry x="70" y="255" width="1580" height="595" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_router" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;API Router&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: routes/index.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Memisahkan endpoint publik (/:username, /portfolio/:username, media) dari endpoint privat yang diproteksi JWT.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="660" y="285" width="400" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_auth_mw" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;JWT Auth Middleware&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: middlewares/auth.middleware.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Verifikasi Bearer JWT dengan public key RS256 dan mengecek kecocokan tokenVersion di DB.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="130" y="435" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_upload_mw" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Upload Middleware&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: middlewares/upload.middleware.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Multer disk storage dengan nama UUID.ext, filter MIME (JPG/PNG/WEBP/GIF), batas ukuran file.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="435" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_pub_ctrl" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Public Portfolio Controller&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: controllers/public.controller.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;getPortfolio (profil + project visibility=public + certifications) &amp;amp; getCertificationImage.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="470" y="435" width="250" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_prof_ctrl" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Profile Controller&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: controllers/profile.controller.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;getMine, upsertMine (validasi magic bytes gambar, update displayName/education/occupation), removeMine, getAvatarFile.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="745" y="435" width="255" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_cert_ctrl" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Certifications Controller&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: controllers/certifications.controller.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;listMine, create, update, remove sertifikasi milik userId + validasi magic bytes &amp;amp; cleanup file lama.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="1020" y="435" width="245" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_err" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Error Middleware&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: middlewares/error.middleware.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;asyncHandler &amp;amp; formatter respons error HTTP (400, 401, 404, 500).&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="130" y="665" width="280" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_prof_svc" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Profile Service&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: services/profile.service.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;findMine(userId), upsertMine(userId, data), removeMine(userId).&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="520" y="665" width="290" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="cmp_prisma" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;Prisma DB Client&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Component: config/db.js]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Singleton PrismaClient terhubung ke PostgreSQL via DATABASE_URL.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;strokeWidth=1;fontColor=#000000;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="920" y="665" width="300" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_key" value="&lt;div style=&quot;line-height:1.28;&quot;&gt;&lt;b style=&quot;font-size:13px;&quot;&gt;JWT Public Key (RS256)&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Shared File: jwt-public.pem]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10.5px;&quot;&gt;Kunci publik untuk memverifikasi signature token dari Auth Service.&lt;/span&gt;&lt;/div&gt;" style="rounded=1;arcSize=8;whiteSpace=wrap;html=1;fillColor=#2E6CA4;strokeColor=#22527D;strokeWidth=1;fontColor=#FFFFFF;verticalAlign=middle;spacing=8;" vertex="1" parent="1">
+          <mxGeometry x="130" y="920" width="290" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_db" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;PostgreSQL Database&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: PostgreSQL 17]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Membaca/menulis tabel users, profiles, certifications, dan projects (public).&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="760" y="905" width="370" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="ext_vol" value="&lt;div style=&quot;line-height:1.25;&quot;&gt;&lt;b style=&quot;font-size:12.5px;&quot;&gt;Profile Uploads Volume&lt;/b&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;[Container: Docker Volume]&lt;/span&gt;&lt;br/&gt;&lt;br/&gt;&lt;span style=&quot;font-size:10px;&quot;&gt;Menyimpan dan menyajikan file gambar avatar &amp;amp; sertifikat.&lt;/span&gt;&lt;/div&gt;" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;fillColor=#438DD5;strokeColor=#3C7FC0;fontColor=#FFFFFF;verticalAlign=middle;spacing=6;" vertex="1" parent="1">
+          <mxGeometry x="1290" y="910" width="300" height="130" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="&lt;b&gt;Routes HTTP requests&lt;/b&gt;&lt;br/&gt;[JSON / Multipart]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="ext_gw" target="cmp_router">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="&lt;b&gt;Protect private routes&lt;/b&gt;&lt;br/&gt;[Express MW]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_router" target="cmp_auth_mw">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="720" y="408" />
+              <mxPoint x="280" y="408" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="&lt;b&gt;Public routes&lt;/b&gt;&lt;br/&gt;[Express]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_router" target="cmp_pub_ctrl">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="810" y="408" />
+              <mxPoint x="595" y="408" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="&lt;b&gt;/profile&lt;/b&gt;&lt;br/&gt;[Express]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_router" target="cmp_prof_ctrl">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="870" y="408" />
+              <mxPoint x="872" y="408" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e5" value="&lt;b&gt;/profile/certifications&lt;/b&gt;&lt;br/&gt;[Express]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_router" target="cmp_cert_ctrl">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="940" y="408" />
+              <mxPoint x="1142" y="408" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e6" value="&lt;b&gt;Parse multipart file&lt;/b&gt;&lt;br/&gt;[Multer]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_prof_ctrl" target="cmp_upload_mw">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="895" y="580" />
+              <mxPoint x="1410" y="580" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="&lt;b&gt;Parse multipart file&lt;/b&gt;&lt;br/&gt;[Multer]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_cert_ctrl" target="cmp_upload_mw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" value="&lt;b&gt;Delegates CRUD&lt;/b&gt;&lt;br/&gt;[JS Call]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_prof_ctrl" target="cmp_prof_svc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="840" y="610" />
+              <mxPoint x="665" y="610" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="&lt;b&gt;Uses&lt;/b&gt;&lt;br/&gt;[Prisma]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_prof_svc" target="cmp_prisma">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" value="&lt;b&gt;Queries public portfolio&lt;/b&gt;&lt;br/&gt;[Prisma]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_pub_ctrl" target="cmp_prisma">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="595" y="628" />
+              <mxPoint x="1010" y="628" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="&lt;b&gt;CRUD certifications&lt;/b&gt;&lt;br/&gt;[Prisma]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_cert_ctrl" target="cmp_prisma">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1142" y="628" />
+              <mxPoint x="1090" y="628" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e12" value="&lt;b&gt;Wraps async handlers&lt;/b&gt;&lt;br/&gt;[Express]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_auth_mw" target="cmp_err">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="&lt;b&gt;Reads PEM&lt;/b&gt;&lt;br/&gt;[FS]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_auth_mw" target="ext_key">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="110" y="545" />
+              <mxPoint x="110" y="975" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e14" value="&lt;b&gt;SQL over TCP&lt;/b&gt;&lt;br/&gt;[Prisma ORM]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_prisma" target="ext_db">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="865" />
+              <mxPoint x="945" y="865" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e15" value="&lt;b&gt;Write/Read/Unlink image&lt;/b&gt;&lt;br/&gt;[Node fs]" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;dashed=1;dashPattern=5 4;strokeColor=#707070;strokeWidth=1.2;endArrow=block;endFill=1;fontColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cmp_upload_mw" target="ext_vol">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="legend_box" value="&lt;b&gt;Legend&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FAFAFA;strokeColor=#CCCCCC;fontColor=#222222;align=left;verticalAlign=top;spacingLeft=12;spacingTop=8;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1465" y="40" width="220" height="156" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_0" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;" vertex="1" parent="1">
+          <mxGeometry x="1477" y="75" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_0" value="Container (External)" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1507" y="72" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_1" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#85BBF0;strokeColor=#5D92C7;" vertex="1" parent="1">
+          <mxGeometry x="1477" y="103" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_1" value="Component (Internal)" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1507" y="100" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_2" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#438DD5;strokeColor=#3C7FC0;" vertex="1" parent="1">
+          <mxGeometry x="1477" y="131" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_2" value="Database / Storage" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1507" y="128" width="168" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_sw_3" value="" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#2E6CA4;strokeColor=#22527D;" vertex="1" parent="1">
+          <mxGeometry x="1477" y="159" width="22" height="16" as="geometry" />
+        </mxCell>
+        <mxCell id="leg_tx_3" value="Secret Key File" style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#222222;" vertex="1" parent="1">
+          <mxGeometry x="1507" y="156" width="168" height="22" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="c4-l4-code" name="04 - Level 4 Code">
+    <mxGraphModel dx="1760" dy="1120" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1760" pageHeight="1120" background="#FFFFFF" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="diag_title" value="&lt;b style=&quot;font-size:20px;&quot;&gt;C4 Level 4 — Code Diagram (Controllers, Services &amp;amp; Prisma Domain Model)&lt;/b&gt;" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontColor=#111111;" vertex="1" parent="1">
+          <mxGeometry x="30" y="20" width="960" height="32" as="geometry" />
+        </mxCell>
+        <mxCell id="diag_sub" value="Struktur kelas/modul pada Profile Service dan skema entitas Prisma aktif (tanpa Article, Album, dan Photo)" style="text;html=1;align=left;verticalAlign=middle;whiteSpace=wrap;fontSize=12;fontColor=#555555;" vertex="1" parent="1">
+          <mxGeometry x="30" y="52" width="1060" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_pub" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;PublicController&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;- prisma: PrismaClient&lt;br/&gt;- UPLOAD_DIR: string&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;&quot;&gt;+ getPortfolio(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;+ getCertificationImage(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;- uploadPath(filename: string): string&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="80" y="110" width="350" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_prof_ctrl" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;ProfileController&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;- allowedFields: string[]&lt;br/&gt;- profileService: ProfileService&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;&quot;&gt;+ getMine(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;+ upsertMine(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;+ removeMine(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;+ getAvatarFile(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;- validImage(mime, bytes): boolean&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="480" y="110" width="360" height="175" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_prof_svc" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Service&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;ProfileService&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;- prisma: PrismaClient&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;&quot;&gt;+ findMine(userId: string): Promise&amp;lt;Profile?&amp;gt;&lt;br/&gt;+ upsertMine(userId: string, data): Promise&amp;lt;Profile&amp;gt;&lt;br/&gt;+ removeMine(userId: string): Promise&amp;lt;BatchPayload&amp;gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="890" y="110" width="360" height="155" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_cert_ctrl" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Controller&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;CertificationsController&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;- prisma: PrismaClient&lt;br/&gt;- uploadDir: string&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;&quot;&gt;+ listMine(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;+ create(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;+ update(req, res): Promise&amp;lt;void&amp;gt;&lt;br/&gt;+ remove(req, res): Promise&amp;lt;void&amp;gt;&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="110" width="360" height="165" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Model: users&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;User&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID &amp;lt;&amp;lt;PK&amp;gt;&amp;gt;&lt;br/&gt;+ username: VarChar(30) &amp;lt;&amp;lt;UQ&amp;gt;&amp;gt;&lt;br/&gt;+ displayName: String?&lt;br/&gt;+ dateOfBirth: Date?&lt;br/&gt;+ email: String &amp;lt;&amp;lt;UQ&amp;gt;&amp;gt;&lt;br/&gt;+ passwordHash: String&lt;br/&gt;+ tokenVersion: Int = 0&lt;br/&gt;+ createdAt / updatedAt: DateTime&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="540" y="380" width="290" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_profile" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Model: profiles&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;Profile&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID &amp;lt;&amp;lt;PK&amp;gt;&amp;gt;&lt;br/&gt;+ userId: UUID &amp;lt;&amp;lt;FK, UQ&amp;gt;&amp;gt;&lt;br/&gt;+ displayName: String&lt;br/&gt;+ headline: String?&lt;br/&gt;+ bio: String?&lt;br/&gt;+ avatarUrl: String?&lt;br/&gt;+ location: String?&lt;br/&gt;+ education: String?&lt;br/&gt;+ occupation: String?&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="80" y="380" width="310" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_cert" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Model: certifications&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;Certification&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID &amp;lt;&amp;lt;PK&amp;gt;&amp;gt;&lt;br/&gt;+ userId: UUID &amp;lt;&amp;lt;FK&amp;gt;&amp;gt;&lt;br/&gt;+ title: String&lt;br/&gt;+ description: String?&lt;br/&gt;+ imageUrl: String&lt;br/&gt;+ createdAt / updatedAt: DateTime&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="380" width="320" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_project" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Model: projects&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;Project&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID &amp;lt;&amp;lt;PK&amp;gt;&amp;gt;&lt;br/&gt;+ userId: UUID &amp;lt;&amp;lt;FK&amp;gt;&amp;gt;&lt;br/&gt;+ name: String&lt;br/&gt;+ description: String?&lt;br/&gt;+ status: ProjectStatus&lt;br/&gt;+ priority: Priority&lt;br/&gt;+ visibility: Visibility&lt;br/&gt;+ repoUrl / demoUrl: String?&lt;br/&gt;+ techStack: String[]&lt;br/&gt;+ dueDate / completedAt: DateTime?&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="910" y="380" width="320" height="245" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_roadmap" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Model: roadmaps&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;Roadmap&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID &amp;lt;&amp;lt;PK&amp;gt;&amp;gt;&lt;br/&gt;+ projectId: UUID &amp;lt;&amp;lt;FK&amp;gt;&amp;gt;&lt;br/&gt;+ title: String&lt;br/&gt;+ description: String?&lt;br/&gt;+ position: Int = 0&lt;br/&gt;+ targetDate: DateTime?&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="540" y="745" width="280" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_task" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Model: tasks&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;Task&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID &amp;lt;&amp;lt;PK&amp;gt;&amp;gt;&lt;br/&gt;+ projectId: UUID &amp;lt;&amp;lt;FK&amp;gt;&amp;gt;&lt;br/&gt;+ roadmapId: UUID? &amp;lt;&amp;lt;FK&amp;gt;&amp;gt;&lt;br/&gt;+ title: String&lt;br/&gt;+ description: String?&lt;br/&gt;+ status: TaskStatus&lt;br/&gt;+ priority: Priority&lt;br/&gt;+ dueDate / completedAt: DateTime?&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="910" y="745" width="300" height="215" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_doc" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Model: project_documents&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;ProjectDocument&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;+ id: UUID &amp;lt;&amp;lt;PK&amp;gt;&amp;gt;&lt;br/&gt;+ projectId: UUID &amp;lt;&amp;lt;FK&amp;gt;&amp;gt;&lt;br/&gt;+ title: String&lt;br/&gt;+ fileUrl: String&lt;br/&gt;+ fileType: String?&lt;br/&gt;+ createdAt / updatedAt: DateTime&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="1300" y="745" width="320" height="180" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_enums" value="&lt;div style=&quot;width:100%;height:100%;font-family:Helvetica,Arial,sans-serif;text-align:left;color:#111111;&quot;&gt;&lt;div style=&quot;text-align:center;padding:6px 10px;border-bottom:1px solid #333333;background:#F4F6FA;&quot;&gt;&lt;span style=&quot;font-size:10px;color:#555555;&quot;&gt;&amp;lt;&amp;lt;Prisma Enums&amp;gt;&amp;gt;&lt;/span&gt;&lt;br/&gt;&lt;b style=&quot;font-size:11.5px;&quot;&gt;DomainEnums&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;padding:6px 10px;font-size:10px;line-height:1.35;border-bottom:1px solid #333333;&quot;&gt;ProjectStatus: planning | active | on_hold | completed&lt;br/&gt;Priority: low | medium | high&lt;br/&gt;TaskStatus: todo | in_progress | done&lt;br/&gt;Visibility: private | public&lt;/div&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#333333;strokeWidth=1.2;verticalAlign=top;spacing=0;overflow=fill;" vertex="1" parent="1">
+          <mxGeometry x="80" y="745" width="350" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="u1" value="uses" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;strokeColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_prof_ctrl" target="cls_prof_svc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u2" value="reads public data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;strokeColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_pub" target="cls_user">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="255" y="320" />
+              <mxPoint x="630" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u3" value="persists" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;strokeColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_prof_svc" target="cls_profile">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1070" y="305" />
+              <mxPoint x="235" y="305" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u4" value="manages" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;dashed=1;endArrow=open;strokeColor=#444444;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_cert_ctrl" target="cls_cert">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u5" value="1  —  0..1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;strokeColor=#222222;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_user" target="cls_profile">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u6" value="1  —  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;strokeColor=#222222;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_user" target="cls_project">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u7" value="1  —  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;strokeColor=#222222;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_user" target="cls_cert">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="685" y="650" />
+              <mxPoint x="1460" y="650" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u8" value="1  —  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;strokeColor=#222222;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_project" target="cls_roadmap">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="980" y="685" />
+              <mxPoint x="680" y="685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u9" value="1  —  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;strokeColor=#222222;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_project" target="cls_task">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="u10" value="1  —  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;strokeColor=#222222;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_project" target="cls_doc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1160" y="685" />
+              <mxPoint x="1460" y="685" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="u11" value="0..1  —  0..*" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=open;strokeColor=#222222;strokeWidth=1.2;fontSize=10;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="cls_roadmap" target="cls_task">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="code_note" value="Garis putus-putus = dependensi antar modul/controller   |   Garis penuh = relasi entitas Prisma (onDelete: Cascade)   |   Model Article, Album &amp; Photo telah dihapus." style="text;html=1;align=left;verticalAlign=middle;fontSize=10.5;fontColor=#444444;" vertex="1" parent="1">
+          <mxGeometry x="80" y="1040" width="1200" height="28" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

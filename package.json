@@ -1,0 +1,23 @@
+{
+  "name": "e-portofolio",
+  "private": true,
+  "workspaces": [
+    "api_gateway",
+    "auth_service",
+    "profile_service",
+    "project_service",
+    "discovery_service"
+  ],
+  "scripts": {
+    "db:migrate": "prisma migrate deploy",
+    "db:migrate:dev": "prisma migrate dev",
+    "db:generate": "prisma generate",
+    "db:studio": "prisma studio"
+  },
+  "devDependencies": {
+    "prisma": "^6.19.3"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.19.3"
+  }
+}

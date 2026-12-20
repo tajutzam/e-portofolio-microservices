@@ -1,0 +1,137 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+      POSTGRES_DB: eportofolio
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD:?Set APP_DB_PASSWORD in .env}
+    # ports:
+    #   - "5432:5432"  # buka hanya untuk dev lokal jika perlu
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./docker/postgres/init-app-user.sh:/docker-entrypoint-initdb.d/10-init-app-user.sh:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d eportofolio"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+    networks:
+      - eportofolio
+
+  # one-shot: jalankan prisma migrate deploy lalu selesai
+  migrate:
+    build:
+      context: .
+      dockerfile: docker/migrator.Dockerfile
+    environment:
+      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}@postgres:5432/eportofolio
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - eportofolio
+
+  api_gateway:
+    build:
+      context: .
+      dockerfile: api_gateway/Dockerfile
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - CORS_ORIGIN=${CORS_ORIGIN:-http://localhost:5173}
+      - PORT=3000
+      - AUTH_SERVICE_URL=http://auth_service:3001
+      - PROFILE_SERVICE_URL=http://profile_service:3002
+      - PROJECT_SERVICE_URL=http://project_service:3003
+      - DISCOVERY_SERVICE_URL=http://discovery_service:3006
+    depends_on:
+      auth_service:
+        condition: service_started
+      profile_service:
+        condition: service_started
+      project_service:
+        condition: service_started
+      discovery_service:
+        condition: service_started
+    networks:
+      - eportofolio
+
+  auth_service:
+    build:
+      context: .
+      dockerfile: auth_service/Dockerfile
+    environment:
+      - JWT_PUBLIC_KEY_PATH=/app/shared/jwt-public.pem
+      - JWT_PRIVATE_KEY_PATH=/run/secrets/jwt-private.pem
+      - NODE_ENV=production
+      - CORS_ORIGIN=${CORS_ORIGIN:-http://localhost:5173}
+      - PORT=3001
+      - DATABASE_URL=postgresql://eportofolio_app:${APP_DB_PASSWORD:?Set APP_DB_PASSWORD in .env}@postgres:5432/eportofolio
+    volumes:
+      - ./secrets/jwt-private.pem:/run/secrets/jwt-private.pem:ro
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    networks:
+      - eportofolio
+
+  profile_service:
+    build:
+      context: .
+      dockerfile: profile_service/Dockerfile
+    environment:
+      - JWT_PUBLIC_KEY_PATH=/app/shared/jwt-public.pem
+      - NODE_ENV=production
+      - CORS_ORIGIN=${CORS_ORIGIN:-http://localhost:5173}
+      - PORT=3002
+      - DATABASE_URL=postgresql://eportofolio_app:${APP_DB_PASSWORD:?Set APP_DB_PASSWORD in .env}@postgres:5432/eportofolio
+      - UPLOAD_DIR=/app/uploads
+    volumes:
+      - profile_uploads:/app/uploads
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    networks:
+      - eportofolio
+
+  project_service:
+    build:
+      context: .
+      dockerfile: project_service/Dockerfile
+    environment:
+      - JWT_PUBLIC_KEY_PATH=/app/shared/jwt-public.pem
+      - NODE_ENV=production
+      - CORS_ORIGIN=${CORS_ORIGIN:-http://localhost:5173}
+      - PORT=3003
+      - DATABASE_URL=postgresql://eportofolio_app:${APP_DB_PASSWORD:?Set APP_DB_PASSWORD in .env}@postgres:5432/eportofolio
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    networks:
+      - eportofolio
+
+  discovery_service:
+    build:
+      context: .
+      dockerfile: discovery_service/Dockerfile
+    environment:
+      - NODE_ENV=production
+      - CORS_ORIGIN=${CORS_ORIGIN:-http://localhost:5173}
+      - PORT=3006
+      - DATABASE_URL=postgresql://eportofolio_app:${APP_DB_PASSWORD:?Set APP_DB_PASSWORD in .env}@postgres:5432/eportofolio
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    networks:
+      - eportofolio
+
+volumes:
+  pgdata:
+  profile_uploads:
+
+networks:
+  eportofolio:
+    driver: bridge
+
