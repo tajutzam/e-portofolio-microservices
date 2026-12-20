@@ -39,8 +39,10 @@
 .task-table select, .task-date-input { min-width: 94px; padding: 5px 4px; border: 0; border-radius: 4px; background: transparent; color: #414657; font: inherit; font-size: 10px; }
 .task-table select:focus, .task-date-input:focus { outline: 2px solid #dce3ff; }
 .task-date-input { color: #e14343; }
-.task-date-cell { white-space: nowrap; }
+.task-date-cell { min-width: 86px; white-space: nowrap; }
 .task-date-range { color: #4c5568; font-family: 'DM Mono', monospace; font-size: 10px; }
+.task-date-due { color: #e14343; }
+.work-card-range { display: block; margin: 4px 0 8px; color: #7d8496; font-family: 'DM Mono', monospace; font-size: 9px; }
 .priority-select { font-weight: 600 !important; }
 .priority-high { color: #e04444 !important; }
 .priority-medium { color: #c07a17 !important; }

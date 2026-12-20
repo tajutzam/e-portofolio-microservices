@@ -15,7 +15,8 @@
     "db:studio": "prisma studio"
   },
   "devDependencies": {
-    "prisma": "^6.19.3"
+    "prisma": "^6.19.3",
+    "prisma-erd-generator": "^3.4.0"
   },
   "dependencies": {
     "@prisma/client": "^6.19.3"
