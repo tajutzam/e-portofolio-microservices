@@ -80,6 +80,21 @@
     return new Intl.DateTimeFormat('id-ID', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(value));
   }
 
+  function projectPeriod(project) {
+    const start = formatDate(project.startDate);
+    const end = formatDate(project.endDate);
+    if (start && end) return `${start} – ${end}`;
+    if (start) return `Mulai ${start}`;
+    if (end) return `Selesai ${end}`;
+    return '';
+  }
+
+  function projectPeriodTitle(project) {
+    const start = formatFullDate(project.startDate) || 'belum ditentukan';
+    const end = formatFullDate(project.endDate) || 'belum ditentukan';
+    return `Periode proyek: ${start} – ${end}`;
+  }
+
   function avatarSrc(url) {
     if (!url) return '';
     const separator = url.includes('?') ? '&' : '?';
@@ -388,6 +403,7 @@
           <div class="pf-project-list">
             {#each filteredProjects as project, i (project.id)}
               {@const badge = statusInfo(project.status)}
+              {@const period = projectPeriod(project)}
               <article class="pf-project-row">
                 <div class="pf-project-aside">
                   <span class="pf-row-num">{String(i + 1).padStart(2, '0')}</span>
@@ -396,6 +412,13 @@
                       <i aria-hidden="true"></i>
                       {badge.label}
                     </span>
+                    {#if period}
+                      <span class="pf-row-period" title={projectPeriodTitle(project)}>
+                        <time datetime={project.startDate || undefined}>{formatDate(project.startDate) || '…'}</time>
+                        <span aria-hidden="true">–</span>
+                        <time datetime={project.endDate || undefined}>{formatDate(project.endDate) || '…'}</time>
+                      </span>
+                    {/if}
                     <time class="pf-row-date">{formatDate(project.updatedAt || project.createdAt)}</time>
                   </div>
                 </div>
@@ -1084,6 +1107,25 @@
     color: var(--subtle);
     font-family: 'DM Mono', monospace;
     font-size: 11px;
+  }
+
+  .pf-row-period {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    color: var(--ink-2);
+    font-family: 'DM Mono', monospace;
+    font-size: 10.5px;
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+
+  .pf-row-period time {
+    color: inherit;
+  }
+
+  .pf-row-period span[aria-hidden] {
+    color: var(--line-strong);
   }
 
   .pf-project-content {

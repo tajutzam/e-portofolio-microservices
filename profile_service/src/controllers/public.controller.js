@@ -15,7 +15,7 @@ const getPortfolio = asyncHandler(async (req, res) => {
       displayName: true,
       profile: { select: { displayName: true, headline: true, bio: true, location: true, education: true, occupation: true, avatarUrl: true } },
       certifications: { orderBy: [{ createdAt: 'desc' }, { id: 'asc' }], select: { id: true, title: true, description: true, imageUrl: true, createdAt: true } },
-      projects: { where: { visibility: 'public' }, orderBy: { updatedAt: 'desc' }, select: { id: true, name: true, description: true, status: true, techStack: true, repoUrl: true, demoUrl: true, createdAt: true, updatedAt: true } },
+      projects: { where: { visibility: 'public' }, orderBy: { updatedAt: 'desc' }, select: { id: true, name: true, description: true, status: true, techStack: true, repoUrl: true, demoUrl: true, startDate: true, endDate: true, createdAt: true, updatedAt: true } },
     },
   });
   if (!user) return res.status(404).json({ success: false, message: 'Portofolio tidak ditemukan.' });

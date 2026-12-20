@@ -162,25 +162,8 @@ async function createRoadmapTask(projectId, roadmapId, userId, data) {
   return task;
 }
 
-async function listDocuments(projectId, userId) {
-  const project = await prisma.project.findFirst({ where: { id: projectId, userId }, select: { id: true } });
-  if (!project) return null;
-  return prisma.projectDocument.findMany({ where: { projectId }, orderBy: { createdAt: 'desc' } });
-}
-
-async function createDocument(projectId, userId, data) {
-  const project = await prisma.project.findFirst({ where: { id: projectId, userId }, select: { id: true } });
-  if (!project) return null;
-  return prisma.projectDocument.create({ data: { ...data, projectId } });
-}
-
-async function removeDocument(id, userId) {
-  return prisma.projectDocument.deleteMany({ where: { id, project: { userId } } });
-}
-
 module.exports = {
   list, count, findById, create, update, remove,
   listTasks, createTask, findTask, updateTask, removeTask,
   listRoadmaps, createRoadmap, updateRoadmap, removeRoadmap, listRoadmapTasks, createRoadmapTask,
-  listDocuments, createDocument, removeDocument,
 };

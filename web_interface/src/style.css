@@ -16,8 +16,11 @@
 .roadmap-overview-open { width: 100%; padding: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; border: 0; background: transparent; text-align: left; cursor: pointer; }
 .roadmap-overview-open > strong { color: #252a3a; font-size: 13px; }
 .roadmap-overview-count { color: #959aaa; font-size: 9px; }
+.roadmap-overview-range { color: #7d8496; font-family: 'DM Mono', monospace; font-size: 9px; }
 .roadmap-overview-card .progress-track { width: 100%; height: 6px; margin-top: 2px; }
 .roadmap-overview-delete { position: absolute; top: 11px; right: 12px; }
+.roadmap-overview-edit { position: absolute; top: 11px; right: 52px; padding: 3px 0; border: 0; background: transparent; color: #526ef0; font-size: 9px; }
+.roadmap-overview-edit:hover { color: #3b56cf; }
 .page-roadmap-form { max-width: 680px; margin: 0 0 16px; }
 .roadmap-page-empty { min-height: 100px; padding: 25px; display: flex; align-items: center; justify-content: center; gap: 10px; border: 1px dashed #dfe3eb; border-radius: 7px; color: #9297a5; font-size: 12px; text-align: center; }
 .roadmap-page-empty p { margin: 0; }
@@ -36,15 +39,20 @@
 .task-table select, .task-date-input { min-width: 94px; padding: 5px 4px; border: 0; border-radius: 4px; background: transparent; color: #414657; font: inherit; font-size: 10px; }
 .task-table select:focus, .task-date-input:focus { outline: 2px solid #dce3ff; }
 .task-date-input { color: #e14343; }
+.task-date-cell { white-space: nowrap; }
+.task-date-range { color: #4c5568; font-family: 'DM Mono', monospace; font-size: 10px; }
 .priority-select { font-weight: 600 !important; }
 .priority-high { color: #e04444 !important; }
 .priority-medium { color: #c07a17 !important; }
 .priority-low { color: #548467 !important; }
 .task-status-select { color: #303442 !important; }
-.task-table .delete-button { opacity: 0; transition: opacity .15s ease; }
-.task-table tr:hover .delete-button, .task-table .delete-button:focus { opacity: 1; }
+.task-table .delete-button, .task-table .edit-button { opacity: 0; transition: opacity .15s ease; }
+.task-table tr:hover .delete-button, .task-table .delete-button:focus, .task-table tr:hover .edit-button, .task-table .edit-button:focus { opacity: 1; }
+.task-table .edit-button { margin-right: 8px; padding: 3px 0; border: 0; background: transparent; color: #526ef0; font-size: 9px; }
+.task-table .edit-button:hover { color: #3b56cf; }
+.task-table :is(input, select):disabled { opacity: 1; -webkit-appearance: none; appearance: none; }
 @media (max-width: 760px) { .roadmap-overview-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .project-detail-heading h1 { font-size: 25px; } }
-@media (max-width: 540px) { .roadmap-overview-grid { grid-template-columns: 1fr; } .roadmap-overview-card { min-height: 88px; } .task-table-wrap { padding: 4px 8px; } .task-table { min-width: 610px; } .task-table th, .task-table td { padding-right: 6px; padding-left: 6px; } .task-table .delete-button { opacity: 1; } .detail-section-heading h2 { font-size: 16px; } }
+@media (max-width: 540px) { .roadmap-overview-grid { grid-template-columns: 1fr; } .roadmap-overview-card { min-height: 88px; } .task-table-wrap { padding: 4px 8px; } .task-table { min-width: 610px; } .task-table th, .task-table td { padding-right: 6px; padding-left: 6px; } .task-table .delete-button, .task-table .edit-button { opacity: 1; } .detail-section-heading h2 { font-size: 16px; } }
 
 /* Blue-and-white authentication styling aligned with the Figma workspace */
 .auth-page { background: #f7f8fc; color: #171a25; }

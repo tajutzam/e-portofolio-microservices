@@ -89,6 +89,8 @@ model Project {
   status      ProjectStatus @default(planning)
   priority    Priority      @default(medium)
   visibility  Visibility    @default(private)
+  startDate   DateTime?
+  endDate     DateTime?
   dueDate     DateTime?
   completedAt DateTime?
   createdAt   DateTime      @default(now())
@@ -101,7 +103,6 @@ model Project {
   user      User              @relation(fields: [userId], references: [id], onDelete: Cascade)
   tasks     Task[]
   roadmaps  Roadmap[]
-  documents ProjectDocument[]
 
   @@index([userId])
   @@index([userId, visibility])
@@ -114,6 +115,8 @@ model Roadmap {
   title       String
   description String?
   position    Int      @default(0)
+  startDate   DateTime?
+  endDate     DateTime?
   targetDate  DateTime?
   createdAt   DateTime @default(now())
   updatedAt   DateTime @updatedAt
@@ -133,6 +136,8 @@ model Task {
   description String?
   status      TaskStatus @default(todo)
   priority    Priority   @default(medium)
+  startDate   DateTime?
+  endDate     DateTime?
   dueDate     DateTime?
   completedAt DateTime?
   createdAt   DateTime   @default(now())
@@ -146,18 +151,3 @@ model Task {
   @@map("tasks")
 }
 
-// Included for the "manage project documents" use case from the first diagram.
-model ProjectDocument {
-  id        String   @id @default(uuid())
-  projectId String
-  title     String
-  fileUrl   String
-  fileType  String?
-  createdAt DateTime @default(now())
-  updatedAt DateTime @updatedAt
-
-  project Project @relation(fields: [projectId], references: [id], onDelete: Cascade)
-
-  @@index([projectId])
-  @@map("project_documents")
-}

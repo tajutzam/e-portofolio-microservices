@@ -1,8 +1,9 @@
 const { asyncHandler } = require('../middlewares/error.middleware');
 const service = require('../services/projects.service');
-const projectFields = ['name', 'description', 'status', 'priority', 'visibility', 'dueDate', 'completedAt', 'repoUrl', 'demoUrl', 'techStack'];
-const taskFields = ['title', 'description', 'status', 'priority', 'dueDate', 'completedAt', 'roadmapId'];
-const roadmapFields = ['title', 'description', 'position', 'targetDate'];
+const projectFields = ['name', 'description', 'status', 'priority', 'visibility', 'startDate', 'endDate', 'dueDate', 'completedAt', 'repoUrl', 'demoUrl', 'techStack'];
+const taskFields = ['title', 'description', 'status', 'priority', 'startDate', 'endDate', 'dueDate', 'completedAt', 'roadmapId'];
+const roadmapFields = ['title', 'description', 'position', 'startDate', 'endDate', 'targetDate'];
+const dateFields = ['startDate', 'endDate', 'dueDate', 'completedAt', 'targetDate'];
 const enums = {
   status: ['planning', 'active', 'on_hold', 'completed'],
   priority: ['low', 'medium', 'high'],
@@ -19,8 +20,9 @@ function validate(data, required = [], kind = 'project') {
   for (const field of required) if (typeof data[field] !== 'string' || !data[field].trim()) return `${field} wajib diisi.`;
   const allowedEnums = kind === 'task' ? { status: ['todo', 'in_progress', 'done'], priority: enums.priority } : enums;
   for (const [field, values] of Object.entries(allowedEnums)) if (data[field] !== undefined && !values.includes(data[field])) return `${field} tidak valid.`;
-  for (const field of ['dueDate', 'completedAt', 'targetDate']) if (data[field] !== undefined && data[field] !== null && (typeof data[field] !== 'string' || Number.isNaN(Date.parse(data[field])))) return `${field} harus berupa tanggal ISO yang valid.`;
-  for (const field of ['dueDate', 'completedAt', 'targetDate']) if (typeof data[field] === 'string') data[field] = new Date(data[field]);
+  for (const field of dateFields) if (data[field] !== undefined && data[field] !== null && (typeof data[field] !== 'string' || Number.isNaN(Date.parse(data[field])))) return `${field} harus berupa tanggal ISO yang valid.`;
+  for (const field of dateFields) if (typeof data[field] === 'string') data[field] = new Date(data[field]);
+  if (data.startDate && data.endDate && data.startDate > data.endDate) return 'startDate tidak boleh melebihi endDate.';
   if (data.roadmapId !== undefined && data.roadmapId !== null && (typeof data.roadmapId !== 'string' || !data.roadmapId.trim() || data.roadmapId.length > 100)) return 'roadmapId tidak valid.';
   if (data.techStack !== undefined && (!Array.isArray(data.techStack) || data.techStack.length > 30 || data.techStack.some((x) => typeof x !== 'string' || !x.trim() || x.length > 80))) return 'techStack harus berupa array berisi maksimal 30 string (maksimal 80 karakter per item).';
   for (const field of ['name', 'title', 'description']) if (data[field] !== undefined && data[field] !== null && (typeof data[field] !== 'string' || data[field].length > (field === 'title' ? 200 : 10000))) return `${field} harus berupa teks maksimal ${field === 'title' ? 200 : 10000} karakter.`;
@@ -133,28 +135,8 @@ const createRoadmapTask = asyncHandler(async (req, res) => {
   const item = await service.createRoadmapTask(req.params.projectId, req.params.roadmapId, req.auth.sub, data);
   if (!item) return res.status(404).json({ success: false, message: 'Roadmap tidak ditemukan.' });
   res.status(201).json({ success: true, data: item });
-});
-const listDocuments = asyncHandler(async (req, res) => {
-  const data = await service.listDocuments(req.params.projectId, req.auth.sub);
-  if (!data) return res.status(404).json({ success: false, message: 'Project tidak ditemukan.' });
-  res.json({ success: true, data });
-});
-const createDocument = asyncHandler(async (req, res) => {
-  const { title, fileUrl, fileType } = req.body || {};
-  if (typeof title !== 'string' || !title.trim() || typeof fileUrl !== 'string' || !/^https?:\/\//i.test(fileUrl.trim())) return res.status(400).json({ success: false, message: 'title dan fileUrl HTTP(S) wajib diisi.' });
-  if (title.length > 200 || fileType !== undefined && fileType !== null && (typeof fileType !== 'string' || fileType.length > 100)) return res.status(400).json({ success: false, message: 'title maksimal 200 dan fileType maksimal 100 karakter.' });
-  const data = await service.createDocument(req.params.projectId, req.auth.sub, { title: title.trim(), fileUrl: fileUrl.trim(), fileType: fileType || null });
-  if (!data) return res.status(404).json({ success: false, message: 'Project tidak ditemukan.' });
-  res.status(201).json({ success: true, data });
-});
-const removeDocument = asyncHandler(async (req, res) => {
-  const result = await service.removeDocument(req.params.id, req.auth.sub);
-  if (!result.count) return res.status(404).json({ success: false, message: 'Dokumen tidak ditemukan.' });
-  res.status(204).send();
-});
-module.exports = {
+});module.exports = {
   list, getById, create, update, remove,
   listTasks, createTask, getTask, updateTask, removeTask,
   listRoadmaps, createRoadmap, updateRoadmap, removeRoadmap, listRoadmapTasks, createRoadmapTask,
-  listDocuments, createDocument, removeDocument,
 };
